@@ -8,4 +8,4 @@ Let's have a couple of useful links first.
 
 [A playlist about Streamlit use cases](https://youtube.com/playlist?list=PLtqF5YXg7GLmCvTswG32NqQypOuYkPRUE&si=StUGAEYyn-mHI_TN)
 
-[Markdown language cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+[Markdown language cheatsheet](https://www.markdownguide.org/cheat-sheet/)
