@@ -13,3 +13,5 @@ Let's have a couple of useful links first.
 [Streamlit Share](https://share.streamlit.io/signup)
 
 [GAR online](https://8dtcp3tfvmb6yyitr9cfyu.streamlit.app/)
+
+[Learn Bokeh](https://docs.bokeh.org/en/latest/docs/first_steps.html)
