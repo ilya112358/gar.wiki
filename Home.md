@@ -11,3 +11,5 @@ Let's have a couple of useful links first.
 [Markdown language cheatsheet](https://www.markdownguide.org/cheat-sheet/)
 
 [Streamlit Share](https://share.streamlit.io/signup)
+
+[GAR online](https://8dtcp3tfvmb6yyitr9cfyu.streamlit.app/)
