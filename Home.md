@@ -6,6 +6,8 @@ Let's have a couple of useful links first.
 
 [Streamlit docs](https://docs.streamlit.io/)
 
+[Streamlit Forums](https://discuss.streamlit.io/latest)
+
 [A playlist about Streamlit use cases](https://youtube.com/playlist?list=PLtqF5YXg7GLmCvTswG32NqQypOuYkPRUE&si=StUGAEYyn-mHI_TN)
 
 [Markdown language cheatsheet](https://www.markdownguide.org/cheat-sheet/)
