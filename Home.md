@@ -17,3 +17,5 @@ Let's have a couple of useful links first.
 [GAR online](https://gaitreport.streamlit.app/)
 
 [Learn Bokeh](https://docs.bokeh.org/en/latest/docs/first_steps.html)
+
+[How to build a multi-language dashboard with Streamlit](https://localazy.com/blog/how-to-build-a-multi-language-dashboard-with-streamlit)
